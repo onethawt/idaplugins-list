@@ -404,6 +404,8 @@ Labeless provides easy to use dynamic dumping tool, which supports automatic on-
 
 * [REtypedef](https://github.com/zyantific/REtypedef): REtypedef is an IDA PRO plugin that allows defining custom substitutions for function names. It comes with a default ruleset providing substitutions for many common STL types.
 
+* [RevEng.AI](https://github.com/zyantific/REtypedef): Allows access to RevEng.AI CoPilot without leaving IDA Pro. Automatically identify variants of debugging symbols, recover functions from different binary versions or samples, merge struct and data types, and access the AI Decompiler.
+
 * [rizzo](https://github.com/devttys0/ida/tree/master/plugins/rizzo): Identifies and re-names functions between two or more IDBs based on:
     * Formal signatures (i.e., exact function signatures)
     * References to unique string
